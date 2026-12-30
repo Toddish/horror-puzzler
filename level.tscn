@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://drqdyykud1xm7"]
+
+[ext_resource type="PackedScene" uid="uid://clb05rs1mkc7f" path="res://player/player.tscn" id="1_u52ul"]
+
+[node name="Node3D" type="Node3D" unique_id=284213653]
+
+[node name="Player" parent="." unique_id=1888478487 instance=ExtResource("1_u52ul")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
+
+[node name="Geometry" type="Node3D" parent="." unique_id=1859859191]
+
+[node name="Floor" type="CSGBox3D" parent="Geometry" unique_id=28400251]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
+use_collision = true
+collision_mask = 2
+size = Vector3(100, 0.5, 100)
+
+[node name="CSGBox3D" type="CSGBox3D" parent="Geometry" unique_id=687097479]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.27826667, -7.0214844)
+use_collision = true
+collision_layer = 5
+collision_mask = 2
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=527811460]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.253669, -10.637085)
+light_color = Color(0.1434859, 0.33208245, 0.100421496, 1)
+light_energy = 4.111
+omni_range = 31.748
