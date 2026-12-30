@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://cc5p8gnxb3bd7"]
+
+[ext_resource type="Script" uid="uid://b0hts1xdbkoqd" path="res://items/data/item_data.gd" id="1_c2ypf"]
+[ext_resource type="PackedScene" uid="uid://db1nsnbf0uuw6" path="res://items/models/box.tscn" id="1_nqu1l"]
+
+[resource]
+script = ExtResource("1_c2ypf")
+display_name = "Box"
+description = "A simple box"
+model = ExtResource("1_nqu1l")
+metadata/_custom_type_script = "uid://b0hts1xdbkoqd"

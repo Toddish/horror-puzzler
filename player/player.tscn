@@ -22,3 +22,5 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.27339044)
 
 [node name="RayCast3D" type="RayCast3D" parent="Head" unique_id=1229292530]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, -0.31453174)
+collision_mask = 2
+collide_with_areas = true
