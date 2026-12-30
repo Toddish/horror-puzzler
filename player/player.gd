@@ -10,6 +10,9 @@ extends CharacterBody3D
 @export_range(0.0005, 0.01, 0.0005) var mouse_sensitivity := 0.002
 @export_range(0.0, 90.0, 0.1, "radians_as_degrees") var max_pitch := deg_to_rad(85.0)
 
+@export_group("Misc")
+@export var interactor: Interactor
+
 @onready var head: Node3D = $Head
 
 
@@ -43,6 +46,8 @@ func _unhandled_input(event: InputEvent) -> void:
 
 	if motion:
 		_look(motion.screen_relative)
+	elif event.is_action_pressed(&"interact"):
+		interactor.interact(self)
 	elif event.is_action_pressed(&"ui_cancel"):
 		Input.mouse_mode = (
 			Input.MOUSE_MODE_CAPTURED

@@ -7,7 +7,7 @@
 [node name="Node3D" type="Node3D" unique_id=284213653]
 
 [node name="Player" parent="." unique_id=1888478487 instance=ExtResource("1_u52ul")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.95, 0)
 
 [node name="Geometry" type="Node3D" parent="." unique_id=1859859191]
 
@@ -24,5 +24,5 @@ light_energy = 4.111
 omni_range = 31.748
 
 [node name="Box" parent="." unique_id=641727587 instance=ExtResource("2_vonw3")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.2581189, -10.886625)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8145914, -5.984791)
 item = ExtResource("3_oi3di")
