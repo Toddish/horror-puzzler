@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://da3nvbvok3c8h"]
+
+[ext_resource type="Script" uid="uid://bcxv25jcb1lhh" path="res://ui/inventory_screen.gd" id="1_bjxgs"]
+
+[node name="InventoryScreen" type="Control" unique_id=614619059]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_bjxgs")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=2052339518]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.08627451, 0.08627451, 0.08627451, 0.72156864)

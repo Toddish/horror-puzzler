@@ -2,9 +2,13 @@
 
 [ext_resource type="PackedScene" uid="uid://dd5rkg8nmvcef" path="res://ui/hud.tscn" id="1_dcmab"]
 [ext_resource type="Script" uid="uid://c831mduha73m5" path="res://ui/game_ui.gd" id="1_w46tp"]
+[ext_resource type="PackedScene" uid="uid://da3nvbvok3c8h" path="res://ui/inventory_screen.tscn" id="3_7hrjk"]
 
 [node name="GameUI" type="CanvasLayer" unique_id=1055014390]
 script = ExtResource("1_w46tp")
 
 [node name="Hud" parent="." unique_id=929248401 instance=ExtResource("1_dcmab")]
+unique_name_in_owner = true
+
+[node name="InventoryScreen" parent="." unique_id=614619059 instance=ExtResource("3_7hrjk")]
 unique_name_in_owner = true
