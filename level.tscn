@@ -5,7 +5,39 @@
 [ext_resource type="Resource" uid="uid://cc5p8gnxb3bd7" path="res://items/box.tres" id="3_oi3di"]
 [ext_resource type="PackedScene" uid="uid://dqaacwtfvxmus" path="res://ui/game_ui.tscn" id="4_0b4ue"]
 
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_0b4ue"]
+sky_top_color = Color(0.083880566, 0.10969902, 0.14408863, 1)
+sky_horizon_color = Color(0.14381331, 0.147663, 0.15388958, 1)
+ground_bottom_color = Color(0.03817046, 0.027750786, 0.01826752, 1)
+ground_horizon_color = Color(0.14381331, 0.147663, 0.15388958, 1)
+energy_multiplier = 0.6
+
+[sub_resource type="Sky" id="Sky_f2txt"]
+sky_material = SubResource("ProceduralSkyMaterial_0b4ue")
+
+[sub_resource type="Environment" id="Environment_1ainy"]
+background_mode = 1
+background_color = Color(0.021434637, 0.021434635, 0.021434633, 1)
+sky = SubResource("Sky_f2txt")
+ambient_light_source = 2
+ambient_light_color = Color(0.33301845, 0.5375343, 1, 1)
+ambient_light_energy = 0.36
+tonemap_mode = 2
+fog_enabled = true
+fog_light_color = Color(0.13782892, 0.061108634, 0.17612606, 1)
+fog_density = 0.02
+volumetric_fog_density = 0.2884
+volumetric_fog_albedo = Color(0.33660764, 0.3366076, 0.3366076, 1)
+
 [node name="Node3D" type="Node3D" unique_id=284213653]
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1205415818]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+light_color = Color(0.69965345, 0.69965345, 0.69965345, 1)
+shadow_enabled = true
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1557649769]
+environment = SubResource("Environment_1ainy")
 
 [node name="Player" parent="." unique_id=1888478487 instance=ExtResource("1_u52ul")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.9604645e-08, 0)
@@ -17,12 +49,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.25, 0)
 use_collision = true
 collision_mask = 2
 size = Vector3(100, 0.5, 100)
-
-[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=527811460]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.253669, -10.637085)
-light_color = Color(0.1434859, 0.33208245, 0.100421496, 1)
-light_energy = 4.111
-omni_range = 31.748
 
 [node name="Box" parent="." unique_id=641727587 instance=ExtResource("2_vonw3")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1, -5.985)
