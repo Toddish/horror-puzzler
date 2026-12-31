@@ -3,16 +3,17 @@
 [ext_resource type="PackedScene" uid="uid://clb05rs1mkc7f" path="res://player/player.tscn" id="1_u52ul"]
 [ext_resource type="PackedScene" uid="uid://cuf23vavxfbof" path="res://items/pickup/item_pickup.tscn" id="2_vonw3"]
 [ext_resource type="Resource" uid="uid://cc5p8gnxb3bd7" path="res://items/box.tres" id="3_oi3di"]
+[ext_resource type="PackedScene" uid="uid://dqaacwtfvxmus" path="res://ui/game_ui.tscn" id="4_0b4ue"]
 
 [node name="Node3D" type="Node3D" unique_id=284213653]
 
 [node name="Player" parent="." unique_id=1888478487 instance=ExtResource("1_u52ul")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.95, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.9604645e-08, 0)
 
 [node name="Geometry" type="Node3D" parent="." unique_id=1859859191]
 
 [node name="Floor" type="CSGBox3D" parent="Geometry" unique_id=28400251]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.25, 0)
 use_collision = true
 collision_mask = 2
 size = Vector3(100, 0.5, 100)
@@ -24,5 +25,7 @@ light_energy = 4.111
 omni_range = 31.748
 
 [node name="Box" parent="." unique_id=641727587 instance=ExtResource("2_vonw3")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8145914, -5.984791)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -5.985)
 item = ExtResource("3_oi3di")
+
+[node name="GameUI" parent="." unique_id=1055014390 instance=ExtResource("4_0b4ue")]

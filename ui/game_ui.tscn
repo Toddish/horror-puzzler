@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://dqaacwtfvxmus"]
+
+[ext_resource type="PackedScene" uid="uid://dd5rkg8nmvcef" path="res://ui/hud.tscn" id="1_dcmab"]
+
+[node name="GameUI" type="CanvasLayer" unique_id=1055014390]
+
+[node name="Control" parent="." unique_id=929248401 instance=ExtResource("1_dcmab")]
