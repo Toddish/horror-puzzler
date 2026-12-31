@@ -1,9 +1,17 @@
-[gd_scene format=3 uid="uid://db1nsnbf0uuw6"]
+[gd_scene format=4 uid="uid://db1nsnbf0uuw6"]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_ewrfj"]
+_surfaces = [{
+"aabb": AABB(-0.1, -0.1, -0.1, 0.2, 0.2, 0.2),
+"attribute_data": PackedByteArray("AACAPwAAgD8AAIA/AAAAAAAAAAAAAAAAAACAPwAAgD8AAIA/AAAAAAAAAAAAAAAAAACAPwAAgD8AAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAPwAAgD8AAIA/AACAPwAAgD8AAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAPwAAgD8AAIA/AAAAAAAAAAAAAAAAAACAPwAAgD8AAIA/AAAAAAAAAAAAAAAAAACAPwAAgD8AAIA/AACAPwAAgD8AAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAPwAAgD8AAIA/AACAPwAAgD8AAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAPwAAgD8AAIA/"),
+"format": 34359738391,
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 36,
+"vertex_data": PackedByteArray("zczMvc3MzL3NzMw9zczMvc3MzL3NzMy9zczMvc3MzD3NzMy9zczMPc3MzL3NzMy9zczMvc3MzL3NzMy9zczMvc3MzL3NzMw9zczMvc3MzD3NzMy9zczMvc3MzL3NzMy9zczMPc3MzL3NzMy9zczMvc3MzD3NzMy9zczMvc3MzD3NzMw9zczMvc3MzL3NzMw9zczMvc3MzL3NzMw9zczMvc3MzD3NzMw9zczMPc3MzD3NzMw9zczMPc3MzD3NzMw9zczMvc3MzD3NzMw9zczMvc3MzD3NzMy9zczMvc3MzL3NzMw9zczMPc3MzL3NzMw9zczMPc3MzL3NzMy9zczMPc3MzD3NzMw9zczMPc3MzL3NzMw9zczMvc3MzL3NzMw9zczMPc3MzL3NzMy9zczMPc3MzL3NzMw9zczMPc3MzD3NzMw9zczMPc3MzL3NzMy9zczMPc3MzD3NzMy9zczMvc3MzD3NzMy9zczMvc3MzD3NzMy9zczMPc3MzD3NzMy9zczMPc3MzD3NzMw9zczMPc3MzD3NzMw9zczMPc3MzD3NzMy9zczMPc3MzL3NzMy9AAD/f/9//n8AAP9//3/+fwAA/3//f/5//38AAP//AAD/fwAA//8AAP9/AAD//wAA/////wAA/z//////AAD/P/////8AAP8/AAD/f/9//n8AAP9//3/+fwAA/3//f/5//3//fwAA/z//f/9/AAD/P/9//38AAP8//3//////AAD/f/////8AAP9//////wAA/38AAP//AAD/fwAA//8AAP9/AAD//wAA/3//fwAA/z//f/9/AAD/P/9//38AAP8/////f/9//n////9//3/+f////3//f/5//////wAA/z//////AAD/P/////8AAP8//3//////AAD/f/////8AAP9//////wAA////f/9//n////9//3/+f////3//f/5/")
+}]
 
 [node name="Node3D" type="Node3D" unique_id=991065932]
 
-[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=1351482359]
-use_collision = true
-collision_layer = 4
-collision_mask = 0
-size = Vector3(0.2, 0.2, 0.2)
+[node name="CSGBakedMeshInstance3D" type="MeshInstance3D" parent="." unique_id=649966468]
+mesh = SubResource("ArrayMesh_ewrfj")

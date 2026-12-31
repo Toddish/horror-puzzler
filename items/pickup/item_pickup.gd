@@ -11,6 +11,7 @@ extends Node3D
 
 @onready var _model_container: Node3D = $ModelContainer
 @onready var _interactable: Area3D = $Area3D
+@onready var _collision_shape: CollisionShape3D = $Area3D/CollisionShape3D
 
 
 func _ready() -> void:
@@ -27,10 +28,38 @@ func _refresh_model() -> void:
 	if item == null:
 		return
 
-	if item.model:
-		_model_container.add_child(item.model.instantiate())
+	var model = item.model
+	if model == null:
+		return
+
+	var instance = model.instantiate()
+	_model_container.add_child(instance)
+	if not Engine.is_editor_hint():
+		_shape_collision(instance)
 
 
 func _on_interacted(_player: Player) -> void:
 	print("Add to inventory")
 	queue_free()
+
+
+func _shape_collision(instance: Node3D) -> void:
+	var meshes := instance.find_children("*", "MeshInstance3D", true, false)
+	if instance is MeshInstance3D:
+		meshes.append(instance)
+
+	var to_shape := _collision_shape.global_transform.affine_inverse()
+	var faces := PackedVector3Array()
+	for node: Node in meshes:
+		var node_instance := node as MeshInstance3D
+		if node_instance.mesh:
+			faces.append_array(
+				to_shape * instance.global_transform * node_instance.mesh.get_faces()
+			)
+
+	if faces.is_empty():
+		return
+
+	var shape := ConcavePolygonShape3D.new()
+	shape.set_faces(faces)
+	_collision_shape.shape = shape
