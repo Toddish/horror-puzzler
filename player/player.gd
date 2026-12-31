@@ -14,6 +14,7 @@ extends CharacterBody3D
 @export var interactor: Interactor
 
 @onready var head: Node3D = $Head
+@onready var inventory: Inventory = $Inventory
 
 
 func _ready() -> void:

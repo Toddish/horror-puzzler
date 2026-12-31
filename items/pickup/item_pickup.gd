@@ -38,8 +38,8 @@ func _refresh_model() -> void:
 		_shape_collision(instance)
 
 
-func _on_interacted(_player: Player) -> void:
-	print("Add to inventory")
+func _on_interacted(player: Player) -> void:
+	player.inventory.add_item(item, amount)
 	queue_free()
 
 

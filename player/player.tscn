@@ -2,12 +2,13 @@
 
 [ext_resource type="Script" uid="uid://0dhmqi1virfm" path="res://player/player.gd" id="1_oul6g"]
 [ext_resource type="Script" uid="uid://coop4mc5vaslc" path="res://player/interactor.gd" id="2_rkbax"]
+[ext_resource type="Script" uid="uid://v3hhod5p1v65" path="res://inventory/inventory.gd" id="3_g1dw6"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_oul6g"]
 radius = 0.35
 height = 1.9
 
-[node name="Node3D" type="CharacterBody3D" unique_id=1888478487 node_paths=PackedStringArray("interactor")]
+[node name="Player" type="CharacterBody3D" unique_id=1888478487 node_paths=PackedStringArray("interactor")]
 collision_layer = 2
 collision_mask = 5
 script = ExtResource("1_oul6g")
@@ -28,3 +29,6 @@ target_position = Vector3(0, 0, -2)
 collision_mask = 4
 collide_with_areas = true
 script = ExtResource("2_rkbax")
+
+[node name="Inventory" type="Node" parent="." unique_id=1333744143]
+script = ExtResource("3_g1dw6")

@@ -56,3 +56,8 @@ item = ExtResource("3_oi3di")
 
 [node name="GameUI" parent="." unique_id=1055014390 node_paths=PackedStringArray("player") instance=ExtResource("4_0b4ue")]
 player = NodePath("../Player")
+
+[node name="ItemPickup" parent="." unique_id=63576252 instance=ExtResource("2_vonw3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.295, 0.1, -5.881)
+item = ExtResource("3_oi3di")
+amount = 3
