@@ -1,12 +1,14 @@
 class_name Inventory
 extends Node
 
-var _items: Array[ItemStack] = []
+signal changed
+
+var _stacks: Array[ItemStack] = []
 
 
 func add_item(item: ItemData, amount: int) -> void:
 	var existing_stack: ItemStack
-	for stack: ItemStack in _items:
+	for stack: ItemStack in _stacks:
 		if stack.item == item:
 			existing_stack = stack
 			break
@@ -14,4 +16,10 @@ func add_item(item: ItemData, amount: int) -> void:
 	if existing_stack:
 		existing_stack.count += amount
 	else:
-		_items.append(ItemStack.new(item, amount))
+		_stacks.append(ItemStack.new(item, amount))
+
+	changed.emit()
+
+
+func get_stacks() -> Array[ItemStack]:
+	return _stacks.duplicate()

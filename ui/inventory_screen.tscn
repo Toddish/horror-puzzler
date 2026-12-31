@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://da3nvbvok3c8h"]
 
 [ext_resource type="Script" uid="uid://bcxv25jcb1lhh" path="res://ui/inventory_screen.gd" id="1_bjxgs"]
+[ext_resource type="PackedScene" uid="uid://c4oa0nvg1y333" path="res://inventory/inventory_slot.tscn" id="2_j3mmr"]
 
 [node name="InventoryScreen" type="Control" unique_id=614619059]
 process_mode = 3
@@ -11,6 +12,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_bjxgs")
+inventory_slot = ExtResource("2_j3mmr")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=2052339518]
 layout_mode = 1
@@ -20,3 +22,22 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 color = Color(0.08627451, 0.08627451, 0.08627451, 0.72156864)
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1329206780]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ScrollContainer" type="ScrollContainer" parent="HBoxContainer" unique_id=250109938]
+custom_minimum_size = Vector2(400, 0)
+custom_maximum_size = Vector2(400, -1)
+layout_mode = 2
+
+[node name="StacksContainer" type="VBoxContainer" parent="HBoxContainer/ScrollContainer" unique_id=1414254970]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(400, 0)
+layout_mode = 2
+size_flags_vertical = 3
