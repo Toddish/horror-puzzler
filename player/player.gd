@@ -13,7 +13,7 @@ extends CharacterBody3D
 @export_group("Head bob")
 @export var bob_height := 0.02
 @export var bob_sway := 0.01
-@export var step_length := 0.8
+@export var step_length := 1.5
 # The speed to go from 0 bob to bob and back
 @export var bob_fade_speed := 6.0
 
