@@ -44,11 +44,31 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.9604645e-08, 0)
 
 [node name="Geometry" type="Node3D" parent="." unique_id=1859859191]
 
-[node name="Floor" type="CSGBox3D" parent="Geometry" unique_id=28400251]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.25, 0)
+[node name="CSGBox3D" type="CSGBox3D" parent="Geometry" unique_id=1730069097]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.4282532, 0.5607052, -4.976227)
+size = Vector3(27.815735, 4.856079, 22.33551)
+
+[node name="CSGBox3D" type="CSGBox3D" parent="Geometry/CSGBox3D" unique_id=698121035]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6336365, -1.0906706, 0.30566406)
+operation = 2
+size = Vector3(24.981018, 8.050112, 20.271484)
+
+[node name="Ceiling" type="CSGBox3D" parent="Geometry" unique_id=861834774]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.9031372, 3.2263875, -6.74765)
+size = Vector3(28.866577, 0.8236084, 30.385681)
+
+[node name="Floor" type="CSGBox3D" parent="Geometry" unique_id=1012347855]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.903, -0.5, -6.748)
 use_collision = true
-collision_mask = 2
-size = Vector3(100, 0.5, 100)
+collision_mask = 6
+size = Vector3(28.867, 1, 30.386)
+
+[node name="Lights" type="Node3D" parent="." unique_id=445249295]
+
+[node name="OmniLight3D" type="OmniLight3D" parent="Lights" unique_id=1305530248]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6385784, -7.7578797)
+light_energy = 0.396
+omni_range = 1094.088
 
 [node name="Box" parent="." unique_id=641727587 instance=ExtResource("2_vonw3")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1, -5.985)

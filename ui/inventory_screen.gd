@@ -45,7 +45,6 @@ func close() -> void:
 
 
 func _refresh_items() -> void:
-	print("Refreshing")
 	var stacks := _player.inventory.get_stacks()
 	stacks.sort_custom(
 		func(a: ItemStack, b: ItemStack):
@@ -62,4 +61,3 @@ func _refresh_items() -> void:
 		var slot := inventory_slot.instantiate()
 		slot.setup(stack.item.display_name, stack.count)
 		stacks_container.add_child(slot)
-		print("Adding child")
